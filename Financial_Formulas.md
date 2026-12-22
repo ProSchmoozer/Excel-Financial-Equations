@@ -10,7 +10,7 @@ OR function: =OR(A2>1,A2<100)
 COUNTIFS multiple criteria: https://www.ablebits.com/office-addins-blog/excel-countifs-multiple-criteria/ 
 To count text cells: =COUNTIF(A3:A12,”?*”). 
 
-Check a cell value or text: =ISNUMBER 
+Check a cell value or text: =ISNUMBER
 IFERROR 
 
 How to SUBTOTAL: https://www.youtube.com/watch?v=y7hXCKDUzWE
